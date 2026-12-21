@@ -1,7 +1,5 @@
 # Springboot S3 File API
 
----
-
 ## Teck Stack:
 ### Frontend `apps/web`
 - **Language:** Typescript
