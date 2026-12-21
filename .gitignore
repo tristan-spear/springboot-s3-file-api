@@ -14,5 +14,5 @@ out/
 # Secrets and local data
 .env
 .env.*
-storage/
+**/api/storage/
 *.log
