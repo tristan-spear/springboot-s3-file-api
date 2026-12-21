@@ -1,15 +1,15 @@
 # Springboot S3 File API
 
-## Teck Stack:
-### Frontend `apps/web`
+## Tech Stack:
+### Frontend - `apps/web`
 - **Language:** `Typescript`
 - **Framework:** `React` / `Next.js`
 - **Styling:** 
 - **Hosting:** `Vercel`
 
-### Backend `apps/api`
-- **Language:** `Java`
-- **Framework:** `Spring Boot 3`
+### Backend - `apps/api`
+- **Language:** `Java 21`
+- **Framework:** `Spring Boot 4`
 - **Build & Persistence:** `Maven`, `Spring Data JPA`
 - **Hosting:** `AWS EC2`
 
