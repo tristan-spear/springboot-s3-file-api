@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: api
+  profiles:
+    active: local        # switch to "s3" in Part C
+  servlet:
+    multipart:
+      max-file-size: 10MB      # reject bigger uploads
+      max-request-size: 10MB
